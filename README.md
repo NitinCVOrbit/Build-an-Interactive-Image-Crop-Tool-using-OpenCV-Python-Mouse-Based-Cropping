@@ -23,6 +23,3 @@ An interactive image cropping tool built with **Python and OpenCV** that lets yo
 | Save crop | `S` |
 | Quit tool | `Q` |
 
----
-```bash
-pip install opencv-python
